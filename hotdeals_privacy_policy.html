@@ -43,6 +43,21 @@
       color: #656d76;
       margin-bottom: 28px;
     }
+    .title-en {
+      display: block;
+      margin-top: 6px;
+      color: #57606a;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .en {
+      display: block;
+      margin-top: 4px;
+      color: #57606a;
+    }
+    p.en {
+      margin-top: -12px;
+    }
     .table-wrap {
       overflow-x: auto;
     }
@@ -70,6 +85,10 @@
       .meta {
         color: #8b949e;
       }
+      .title-en,
+      .en {
+        color: #8b949e;
+      }
       a {
         color: #58a6ff;
       }
@@ -84,72 +103,121 @@
 </head>
 <body>
 <main>
-  <h1>꿀소식 개인정보 처리방침</h1>
-  <p class="meta">시행일: 2026년 7월 14일</p>
+  <h1>꿀소식 개인정보 처리방침 <span class="title-en" lang="en">HotDeals Privacy Policy</span></h1>
+  <p class="meta">시행일: 2026년 7월 14일 <span class="en" lang="en">Effective date: July 14, 2026</span></p>
 
   <p>
     꿀소식은 Android와 iOS에서 제공되는 핫딜 타임라인, 게시글 보기, 키워드 기반 푸시 알림 앱입니다.
     앱은 로그인 없이 사용할 수 있으며, 서비스 제공, 푸시 알림, 앱 설정 저장, 광고 운영 및 안정성 개선을 위해
     아래와 같은 정보를 처리합니다.
   </p>
+  <p class="en" lang="en">
+    HotDeals is an Android and iOS app that provides a hot-deal timeline, article viewing, and keyword-based push
+    notifications. The app can be used without signing in, and it processes the information below to provide the service,
+    deliver push notifications, save app settings, operate advertising, and improve reliability.
+  </p>
 
-  <h2>1. 처리하는 정보</h2>
+  <h2>1. 처리하는 정보 <span class="en" lang="en">Information We Process</span></h2>
   <div class="table-wrap">
     <table>
       <thead>
       <tr>
-        <th>구분</th>
+        <th>구분 <span class="en" lang="en">Category</span></th>
         <th>Android</th>
         <th>iOS</th>
-        <th>이용 목적</th>
+        <th>이용 목적 <span class="en" lang="en">Purpose</span></th>
       </tr>
       </thead>
       <tbody>
       <tr>
-        <td>설치 식별자(regId)</td>
-        <td>ANDROID_ID를 바탕으로 생성한 UUID 형식의 설치 식별자를 기기에 저장합니다. ANDROID_ID 원문은 서버로 전송하지 않습니다.</td>
-        <td>앱에서 생성한 UUID v4 형식의 설치 식별자를 기기에 저장합니다.</td>
-        <td>타임라인 호출, 푸시 토큰 등록, 푸시 키워드 및 알림 설정 관리</td>
+        <td>설치 식별자(regId) <span class="en" lang="en">Installation identifier (regId)</span></td>
+        <td>ANDROID_ID를 바탕으로 생성한 UUID 형식의 설치 식별자를 기기에 저장합니다. ANDROID_ID 원문은 서버로 전송하지 않습니다.
+          <span class="en" lang="en">The app stores a UUID-format installation identifier generated from ANDROID_ID on the device. The raw ANDROID_ID is not sent to the server.</span>
+        </td>
+        <td>앱에서 생성한 UUID v4 형식의 설치 식별자를 기기에 저장합니다.
+          <span class="en" lang="en">The app stores an app-generated UUID v4 installation identifier on the device.</span>
+        </td>
+        <td>타임라인 호출, 푸시 토큰 등록, 푸시 키워드 및 알림 설정 관리
+          <span class="en" lang="en">Loading the timeline, registering push tokens, and managing push keywords and notification settings.</span>
+        </td>
       </tr>
       <tr>
-        <td>푸시 알림 정보</td>
-        <td>Firebase Cloud Messaging 토큰, Android 알림 권한 상태, 사용자가 등록한 푸시 키워드 및 알림 설정</td>
-        <td>Firebase Cloud Messaging 토큰, APNs 토큰, iOS 알림 권한 상태, 사용자가 등록한 푸시 키워드 및 알림 설정</td>
-        <td>사용자가 선택한 키워드와 설정에 따른 푸시 알림 발송 및 관리</td>
+        <td>푸시 알림 정보 <span class="en" lang="en">Push notification information</span></td>
+        <td>Firebase Cloud Messaging 토큰, Android 알림 권한 상태, 사용자가 등록한 푸시 키워드 및 알림 설정
+          <span class="en" lang="en">Firebase Cloud Messaging token, Android notification permission status, user-registered push keywords, and notification settings.</span>
+        </td>
+        <td>Firebase Cloud Messaging 토큰, APNs 토큰, iOS 알림 권한 상태, 사용자가 등록한 푸시 키워드 및 알림 설정
+          <span class="en" lang="en">Firebase Cloud Messaging token, APNs token, iOS notification permission status, user-registered push keywords, and notification settings.</span>
+        </td>
+        <td>사용자가 선택한 키워드와 설정에 따른 푸시 알림 발송 및 관리
+          <span class="en" lang="en">Sending and managing push notifications according to the user's selected keywords and settings.</span>
+        </td>
       </tr>
       <tr>
-        <td>앱 사용 설정</td>
-        <td>읽음 표시, 스크랩, 차단 키워드, 최근 푸시 기록, 테마, 알림 표시 방식 등 앱 내부 설정</td>
-        <td>읽음 표시, 스크랩, 차단 키워드, 최근 푸시 기록, 테마, 알림 표시 방식 등 앱 내부 설정</td>
-        <td>사용자 맞춤 화면 표시 및 앱 기능 제공. 읽음, 스크랩, 차단 키워드, 최근 푸시 기록, 테마 등은 주로 기기 내에 저장됩니다.</td>
+        <td>앱 사용 설정 <span class="en" lang="en">App usage settings</span></td>
+        <td>읽음 표시, 스크랩, 차단 키워드, 최근 푸시 기록, 테마, 알림 표시 방식 등 앱 내부 설정
+          <span class="en" lang="en">In-app settings such as read status, scraps, blocked keywords, recent push history, theme, and notification display options.</span>
+        </td>
+        <td>읽음 표시, 스크랩, 차단 키워드, 최근 푸시 기록, 테마, 알림 표시 방식 등 앱 내부 설정
+          <span class="en" lang="en">In-app settings such as read status, scraps, blocked keywords, recent push history, theme, and notification display options.</span>
+        </td>
+        <td>사용자 맞춤 화면 표시 및 앱 기능 제공. 읽음, 스크랩, 차단 키워드, 최근 푸시 기록, 테마 등은 주로 기기 내에 저장됩니다.
+          <span class="en" lang="en">Providing app features and personalized display. Read status, scraps, blocked keywords, recent push history, theme, and similar settings are primarily stored on the device.</span>
+        </td>
       </tr>
       <tr>
-        <td>광고 및 진단 정보</td>
-        <td>Google Mobile Ads SDK가 처리할 수 있는 Android Advertising ID(AAID), 기기 식별자, 대략적인 위치, 광고 노출/상호작용 정보, 성능 데이터, 충돌 및 진단 데이터</td>
-        <td>Google Mobile Ads SDK가 처리할 수 있는 IDFA(ATT 허용 시), 기기 식별자, 대략적인 위치, 광고 노출/상호작용 정보, 성능 데이터, 충돌 및 진단 데이터</td>
-        <td>광고 제공, 광고 성과 측정, 부정 이용 방지, SDK 성능 및 안정성 개선</td>
+        <td>광고 및 진단 정보 <span class="en" lang="en">Advertising and diagnostics information</span></td>
+        <td>Google Mobile Ads SDK가 처리할 수 있는 Android Advertising ID(AAID), 기기 식별자, 대략적인 위치, 광고 노출/상호작용 정보, 성능 데이터, 충돌 및 진단 데이터
+          <span class="en" lang="en">Android Advertising ID (AAID), device identifiers, approximate location, ad impression/interaction information, performance data, crash data, and diagnostics data that may be processed by the Google Mobile Ads SDK.</span>
+        </td>
+        <td>Google Mobile Ads SDK가 처리할 수 있는 IDFA(ATT 허용 시), 기기 식별자, 대략적인 위치, 광고 노출/상호작용 정보, 성능 데이터, 충돌 및 진단 데이터
+          <span class="en" lang="en">IDFA (if ATT permission is granted), device identifiers, approximate location, ad impression/interaction information, performance data, crash data, and diagnostics data that may be processed by the Google Mobile Ads SDK.</span>
+        </td>
+        <td>광고 제공, 광고 성과 측정, 부정 이용 방지, SDK 성능 및 안정성 개선
+          <span class="en" lang="en">Providing ads, measuring ad performance, preventing abuse, and improving SDK performance and reliability.</span>
+        </td>
       </tr>
       <tr>
-        <td>서비스 이용 정보</td>
-        <td>앱 버전, 요청 시각, 접속 IP 주소, 기기 및 OS 정보, 네트워크 오류 및 서버 로그</td>
-        <td>앱 버전, 요청 시각, 접속 IP 주소, 기기 및 OS 정보, 네트워크 오류 및 서버 로그</td>
-        <td>서비스 제공, 장애 대응, 보안 및 운영 품질 개선</td>
+        <td>서비스 이용 정보 <span class="en" lang="en">Service usage information</span></td>
+        <td>앱 버전, 요청 시각, 접속 IP 주소, 기기 및 OS 정보, 네트워크 오류 및 서버 로그
+          <span class="en" lang="en">App version, request time, IP address, device and OS information, network errors, and server logs.</span>
+        </td>
+        <td>앱 버전, 요청 시각, 접속 IP 주소, 기기 및 OS 정보, 네트워크 오류 및 서버 로그
+          <span class="en" lang="en">App version, request time, IP address, device and OS information, network errors, and server logs.</span>
+        </td>
+        <td>서비스 제공, 장애 대응, 보안 및 운영 품질 개선
+          <span class="en" lang="en">Providing the service, responding to failures, improving security, and improving operational quality.</span>
+        </td>
       </tr>
       </tbody>
     </table>
   </div>
 
-  <h2>2. 제3자 SDK 및 서비스</h2>
+  <h2>2. 제3자 SDK 및 서비스 <span class="en" lang="en">Third-Party SDKs and Services</span></h2>
   <p>
     앱은 Android와 iOS 공통으로 서비스 제공과 광고 운영을 위해 다음 제3자 서비스를 사용합니다. 각 제공자는 자체
     개인정보 처리방침에 따라 정보를 처리할 수 있습니다.
   </p>
+  <p class="en" lang="en">
+    The app uses the following third-party services on Android and iOS to provide the service and operate advertising.
+    Each provider may process information under its own privacy policy.
+  </p>
   <ul>
-    <li>Firebase Cloud Messaging: 푸시 알림 토큰 발급, 알림 전달, Firebase Installations 및 진단 정보 처리</li>
-    <li>Google Mobile Ads: 앱 내 광고 제공, 광고 성과 측정, 광고 관련 진단 정보 처리</li>
-    <li>Google User Messaging Platform: 광고 및 개인정보 보호 관련 동의 또는 메시지 표시가 필요한 경우 사용될 수 있음</li>
-    <li>Apple Push Notification service 및 App Store 플랫폼: iOS 푸시 알림 전달, 앱 배포 및 결함 분석 지원</li>
-    <li>Google Play 서비스 및 Google Play 플랫폼: Android 앱 배포, 광고 식별자, 결함 분석 및 보안 관련 기능 지원</li>
+    <li>Firebase Cloud Messaging: 푸시 알림 토큰 발급, 알림 전달, Firebase Installations 및 진단 정보 처리
+      <span class="en" lang="en">Firebase Cloud Messaging: issuing push notification tokens, delivering notifications, and processing Firebase Installations and diagnostics information.</span>
+    </li>
+    <li>Google Mobile Ads: 앱 내 광고 제공, 광고 성과 측정, 광고 관련 진단 정보 처리
+      <span class="en" lang="en">Google Mobile Ads: providing in-app ads, measuring ad performance, and processing ad-related diagnostics information.</span>
+    </li>
+    <li>Google User Messaging Platform: 광고 및 개인정보 보호 관련 동의 또는 메시지 표시가 필요한 경우 사용될 수 있음
+      <span class="en" lang="en">Google User Messaging Platform: may be used when advertising or privacy-related consent or messages need to be shown.</span>
+    </li>
+    <li>Apple Push Notification service 및 App Store 플랫폼: iOS 푸시 알림 전달, 앱 배포 및 결함 분석 지원
+      <span class="en" lang="en">Apple Push Notification service and App Store platform: supporting iOS push notification delivery, app distribution, and issue analysis.</span>
+    </li>
+    <li>Google Play 서비스 및 Google Play 플랫폼: Android 앱 배포, 광고 식별자, 결함 분석 및 보안 관련 기능 지원
+      <span class="en" lang="en">Google Play services and Google Play platform: supporting Android app distribution, advertising identifiers, issue analysis, and security-related features.</span>
+    </li>
   </ul>
   <p>
     참고 링크:
@@ -158,16 +226,32 @@
     <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>,
     <a href="https://www.apple.com/legal/privacy/kr/" target="_blank" rel="noopener noreferrer">Apple 개인정보 처리방침</a>
   </p>
+  <p class="en" lang="en">
+    Reference links:
+    <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>,
+    <a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank" rel="noopener noreferrer">AdMob Privacy and Terms</a>,
+    <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>,
+    <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>
+  </p>
 
-  <h2>3. 광고 식별자와 추적</h2>
+  <h2>3. 광고 식별자와 추적 <span class="en" lang="en">Advertising Identifiers and Tracking</span></h2>
   <p>
     Android에서는 Google Mobile Ads가 Android Advertising ID(AAID)를 광고 제공 및 성과 측정에 사용할 수 있습니다.
     사용자는 Android 또는 Google 설정에서 광고 ID를 재설정하거나 삭제하고 맞춤형 광고 관련 설정을 변경할 수 있습니다.
+  </p>
+  <p class="en" lang="en">
+    On Android, Google Mobile Ads may use the Android Advertising ID (AAID) to provide ads and measure ad performance.
+    Users can reset or delete the advertising ID and change personalized advertising settings in Android or Google settings.
   </p>
   <p>
     iOS에서는 앱이 맞춤형 광고 제공 및 광고 성과 측정을 위해 App Tracking Transparency(ATT) 권한을 요청할 수 있습니다.
     사용자가 허용하지 않으면 IDFA와 같은 광고 식별자는 앱에서 사용할 수 없으며, 광고는 제한적이거나 비개인화된 방식으로
     제공될 수 있습니다.
+  </p>
+  <p class="en" lang="en">
+    On iOS, the app may request App Tracking Transparency (ATT) permission to provide personalized ads and measure ad
+    performance. If the user does not allow tracking, advertising identifiers such as IDFA cannot be used by the app, and
+    ads may be limited or non-personalized.
   </p>
   <p>
     광고 식별자 사용을 제한하거나 거부해도 핫딜 타임라인, 게시글 보기, 푸시 키워드 기능 이용에는 영향을 주지 않습니다.
@@ -175,54 +259,103 @@
     웹사이트에서 수집된 정보와 결합하여 사용자를 추적하기 위해 직접 사용하지 않습니다. 다만 Google Mobile Ads SDK는
     광고 제공과 측정을 위해 기기 식별자 및 광고 데이터를 처리할 수 있습니다.
   </p>
+  <p class="en" lang="en">
+    Limiting or denying use of advertising identifiers does not affect the hot-deal timeline, article viewing, or push
+    keyword features. The app-generated regId is an installation identifier used for push notifications and service
+    functionality, and the operator does not directly use it to track users by combining it with information collected
+    from other companies' apps or websites. However, the Google Mobile Ads SDK may process device identifiers and
+    advertising data to provide and measure ads.
+  </p>
 
-  <h2>4. 웹뷰와 외부 사이트</h2>
+  <h2>4. 웹뷰와 외부 사이트 <span class="en" lang="en">WebView and External Sites</span></h2>
   <p>
     앱은 핫딜 게시글과 바로가기 링크를 앱 내부 WebView 또는 외부 브라우저로 열 수 있습니다. 외부 사이트에서 처리하는
     개인정보, 쿠키, 결제 정보, 로그인 정보는 해당 사이트의 개인정보 처리방침과 이용약관이 적용됩니다.
   </p>
+  <p class="en" lang="en">
+    The app may open hot-deal posts and direct links in an in-app WebView or in an external browser. Personal information,
+    cookies, payment information, and login information processed by external sites are governed by those sites' privacy
+    policies and terms.
+  </p>
 
-  <h2>5. 보관 및 삭제</h2>
+  <h2>5. 보관 및 삭제 <span class="en" lang="en">Retention and Deletion</span></h2>
   <ul>
-    <li>앱 생성 기기 ID는 앱 데이터가 기기에 남아 있는 동안 유지되며, 앱 삭제 또는 앱 데이터 삭제 후 새로 생성됩니다.</li>
-    <li>FCM 토큰과 푸시 키워드는 푸시 기능 제공을 위해 서버에 등록될 수 있으며, 사용자가 키워드를 삭제하거나 알림을 해제하면 서비스 운영에 필요한 범위에서 갱신됩니다.</li>
-    <li>읽음, 스크랩, 차단 키워드, 테마 등 로컬 설정은 기기에 저장되며 앱 삭제 시 함께 삭제됩니다.</li>
-    <li>광고 및 진단 정보는 Google, Apple 등 제3자 제공자의 보관 정책에 따를 수 있습니다.</li>
+    <li>앱 생성 기기 ID는 앱 데이터가 기기에 남아 있는 동안 유지되며, 앱 삭제 또는 앱 데이터 삭제 후 새로 생성됩니다.
+      <span class="en" lang="en">The app-generated device ID is retained while app data remains on the device and is regenerated after the app or app data is deleted.</span>
+    </li>
+    <li>FCM 토큰과 푸시 키워드는 푸시 기능 제공을 위해 서버에 등록될 수 있으며, 사용자가 키워드를 삭제하거나 알림을 해제하면 서비스 운영에 필요한 범위에서 갱신됩니다.
+      <span class="en" lang="en">FCM tokens and push keywords may be registered on the server to provide push features and are updated as needed when the user deletes keywords or disables notifications.</span>
+    </li>
+    <li>읽음, 스크랩, 차단 키워드, 테마 등 로컬 설정은 기기에 저장되며 앱 삭제 시 함께 삭제됩니다.
+      <span class="en" lang="en">Local settings such as read status, scraps, blocked keywords, and theme are stored on the device and are deleted when the app is deleted.</span>
+    </li>
+    <li>광고 및 진단 정보는 Google, Apple 등 제3자 제공자의 보관 정책에 따를 수 있습니다.
+      <span class="en" lang="en">Advertising and diagnostics information may be subject to the retention policies of third-party providers such as Google and Apple.</span>
+    </li>
   </ul>
   <p>
     서버에 등록된 푸시 정보 또는 키워드의 삭제가 필요한 경우 아래 문의처로 요청할 수 있습니다.
   </p>
+  <p class="en" lang="en">
+    If you need deletion of push information or keywords registered on the server, you may request it using the contact
+    email below.
+  </p>
 
-  <h2>6. 이용자의 선택권</h2>
+  <h2>6. 이용자의 선택권 <span class="en" lang="en">User Choices</span></h2>
   <ul>
-    <li>iOS 설정에서 꿀소식의 추적 허용 여부를 변경할 수 있습니다.</li>
-    <li>Android 또는 Google 설정에서 광고 ID 재설정, 광고 ID 삭제 또는 맞춤형 광고 관련 설정을 변경할 수 있습니다.</li>
-    <li>Android/iOS 설정 또는 앱 내 설정에서 푸시 알림 권한과 알림 표시 방식을 변경할 수 있습니다.</li>
-    <li>앱 내 푸시 키워드 화면에서 등록한 키워드를 추가하거나 삭제할 수 있습니다.</li>
-    <li>앱 삭제 시 기기에 저장된 로컬 설정과 앱 생성 기기 ID가 삭제됩니다.</li>
+    <li>iOS 설정에서 꿀소식의 추적 허용 여부를 변경할 수 있습니다.
+      <span class="en" lang="en">You can change tracking permission for HotDeals in iOS Settings.</span>
+    </li>
+    <li>Android 또는 Google 설정에서 광고 ID 재설정, 광고 ID 삭제 또는 맞춤형 광고 관련 설정을 변경할 수 있습니다.
+      <span class="en" lang="en">You can reset or delete the advertising ID and change personalized advertising settings in Android or Google settings.</span>
+    </li>
+    <li>Android/iOS 설정 또는 앱 내 설정에서 푸시 알림 권한과 알림 표시 방식을 변경할 수 있습니다.
+      <span class="en" lang="en">You can change push notification permissions and display options in Android/iOS settings or in the app settings.</span>
+    </li>
+    <li>앱 내 푸시 키워드 화면에서 등록한 키워드를 추가하거나 삭제할 수 있습니다.
+      <span class="en" lang="en">You can add or delete registered keywords in the app's push keyword screen.</span>
+    </li>
+    <li>앱 삭제 시 기기에 저장된 로컬 설정과 앱 생성 기기 ID가 삭제됩니다.
+      <span class="en" lang="en">When the app is deleted, local settings and the app-generated device ID stored on the device are deleted.</span>
+    </li>
   </ul>
 
-  <h2>7. 아동의 개인정보</h2>
+  <h2>7. 아동의 개인정보 <span class="en" lang="en">Children's Privacy</span></h2>
   <p>
     꿀소식은 만 13세 미만 아동을 대상으로 하지 않습니다. 운영자가 만 13세 미만 아동의 개인정보가 수집된 사실을 확인한
     경우 합리적으로 가능한 범위에서 해당 정보를 삭제합니다.
   </p>
+  <p class="en" lang="en">
+    HotDeals is not directed to children under the age of 13. If the operator becomes aware that personal information of a
+    child under 13 has been collected, the operator will delete that information to the extent reasonably possible.
+  </p>
 
-  <h2>8. 보안</h2>
+  <h2>8. 보안 <span class="en" lang="en">Security</span></h2>
   <p>
     운영자는 개인정보 보호를 위해 합리적인 기술적, 관리적 조치를 적용합니다. 다만 인터넷 전송 및 전자적 저장 방식의
     특성상 절대적인 보안을 보장할 수는 없습니다.
   </p>
+  <p class="en" lang="en">
+    The operator applies reasonable technical and administrative measures to protect personal information. However, due to
+    the nature of internet transmission and electronic storage, absolute security cannot be guaranteed.
+  </p>
 
-  <h2>9. 방침 변경</h2>
+  <h2>9. 방침 변경 <span class="en" lang="en">Changes to This Policy</span></h2>
   <p>
     본 방침은 앱 기능, 사용 SDK, 법령 또는 운영 정책 변경에 따라 갱신될 수 있습니다. 중요한 변경이 있는 경우 이 페이지의
     시행일을 갱신하여 안내합니다.
   </p>
+  <p class="en" lang="en">
+    This policy may be updated when app features, SDKs, laws, or operating policies change. For material changes, the
+    effective date on this page will be updated.
+  </p>
 
-  <h2>10. 문의</h2>
+  <h2>10. 문의 <span class="en" lang="en">Contact</span></h2>
   <p>
     개인정보 처리와 관련한 문의, 삭제 요청 또는 의견은 아래 이메일로 연락해 주십시오.
+  </p>
+  <p class="en" lang="en">
+    For questions, deletion requests, or feedback regarding privacy, please contact us at the email address below.
   </p>
   <p><a href="mailto:honeyteam00@gmail.com">honeyteam00@gmail.com</a></p>
 </main>
