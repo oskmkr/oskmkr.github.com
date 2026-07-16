@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="꿀소식은 여러 커뮤니티의 핫딜, 특가, 이벤트 소식을 한곳에서 모아보고 키워드 기반 푸시 알림을 받을 수 있는 Android/iOS 앱입니다.">
+  <title>꿀소식 - 핫딜 특가 알림</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    a {
+      color: #0969da;
+    }
+    .hero {
+      padding: 48px 20px 36px;
+      border-bottom: 1px solid #d0d7de;
+      background: #f6f8fa;
+    }
+    .hero-inner,
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .app-header {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 20px;
+      align-items: center;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 32px rgba(31, 35, 40, 0.16);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0;
+      color: #57606a;
+      font-size: 18px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 16px;
+      border: 1px solid #0969da;
+      border-radius: 7px;
+      color: #ffffff;
+      background: #0969da;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button.secondary {
+      color: #0969da;
+      background: transparent;
+    }
+    main {
+      padding: 34px 20px 48px;
+    }
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+      line-height: 1.35;
+    }
+    p, li {
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 18px 0 8px;
+    }
+    .feature {
+      min-height: 132px;
+      padding: 16px;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+    .feature strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+    .preview {
+      width: 100%;
+      height: auto;
+      margin-top: 12px;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+    .meta {
+      color: #656d76;
+      font-size: 14px;
+    }
+    .en {
+      display: block;
+      margin-top: 4px;
+      color: #57606a;
+    }
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 22px 20px 42px;
+      border-top: 1px solid #d0d7de;
+      color: #656d76;
+      font-size: 14px;
+    }
+    @media (max-width: 720px) {
+      .app-header {
+        grid-template-columns: 76px minmax(0, 1fr);
+      }
+      .app-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 18px;
+      }
+      h1 {
+        font-size: 27px;
+      }
+      .subtitle {
+        font-size: 16px;
+      }
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #e6edf3;
+        background: #0d1117;
+      }
+      .hero {
+        border-color: #30363d;
+        background: #161b22;
+      }
+      .subtitle,
+      .meta,
+      .en,
+      footer {
+        color: #8b949e;
+      }
+      a {
+        color: #58a6ff;
+      }
+      .button {
+        border-color: #58a6ff;
+        color: #0d1117;
+        background: #58a6ff;
+      }
+      .button.secondary {
+        color: #58a6ff;
+        background: transparent;
+      }
+      .feature,
+      .preview,
+      footer {
+        border-color: #30363d;
+        background: #0d1117;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="app-header">
+        <img class="app-icon" src="/images/web_hi_res_512.png" alt="꿀소식 앱 아이콘">
+        <div>
+          <h1>꿀소식 - 핫딜 특가 알림</h1>
+          <p class="subtitle">핫딜·특가를 모아보고 키워드, 추천수, 댓글수 알림을 받아보세요.</p>
+          <span class="en" lang="en">HotDeals helps you follow deal communities and receive keyword-based deal alerts.</span>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="button" href="https://apps.apple.com/app/id6787944918">App Store에서 보기</a>
+        <a class="button secondary" href="https://play.google.com/store/apps/details?id=io.oskm.hotdeals">Google Play에서 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <p class="meta">Android 및 iOS 지원 | 문의: <a href="mailto:honeyteam00@gmail.com">honeyteam00@gmail.com</a></p>
+
+    <h2>여러 핫딜 게시판을 한곳에서</h2>
+    <p>
+      꿀소식은 뽐뿌, 딜바다, 루리웹, 쿨엔조이, 어미새, 퀘이사존 등 여러 커뮤니티의 핫딜과 특가 소식을
+      앱 하나에서 확인할 수 있도록 도와줍니다. 최신순, 추천순, 테마 핫딜, 키워드 알림을 통해 관심 있는 딜을 빠르게 찾을 수 있습니다.
+    </p>
+    <p class="en" lang="en">
+      HotDeals brings deal posts from popular Korean communities into one app, with timeline views, recommendation filters,
+      themed deal lists, and keyword notifications.
+    </p>
+
+    <img class="preview" src="/images/hotdeals_app_preview.png" alt="꿀소식 앱 화면 미리보기">
+
+    <h2>주요 기능</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <strong>핫딜 타임라인</strong>
+        최신 핫딜, 인기글, 추천수와 댓글수 기준 게시글을 빠르게 확인합니다.
+      </div>
+      <div class="feature">
+        <strong>키워드 푸시 알림</strong>
+        원하는 상품명이나 브랜드를 등록하면 관련 핫딜이 올라왔을 때 알림을 받을 수 있습니다.
+      </div>
+      <div class="feature">
+        <strong>테마와 필터</strong>
+        급상승 딜, 커피 한 잔 딜, 네이버페이 이벤트, 차단 키워드 등으로 필요한 정보만 골라봅니다.
+      </div>
+    </div>
+
+    <h2>지원 게시판</h2>
+    <ul>
+      <li>뽐뿌</li>
+      <li>딜바다</li>
+      <li>루리웹</li>
+      <li>쿨엔조이</li>
+      <li>어미새</li>
+      <li>퀘이사존</li>
+    </ul>
+
+    <h2>문서 및 지원</h2>
+    <ul>
+      <li><a href="https://oskmkr.github.io/hotdeals_support.html">꿀소식 지원 페이지</a></li>
+      <li><a href="https://oskmkr.github.io/hotdeals_privacy_policy.html">꿀소식 개인정보 처리방침</a></li>
+      <li><a href="https://oskmkr.github.io/app-ads.txt">app-ads.txt</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    © 2026 Honey Team. HotDeals is an app for deal discovery, push notifications, and community article viewing.
+  </footer>
+</body>
+</html>
