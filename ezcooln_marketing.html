@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EZCooln은 쿨엔조이 게시판, 베스트 게시물, 하드웨어 포럼, 커뮤니티 글을 모바일에서 빠르게 탐색하고 댓글과 글쓰기까지 이어갈 수 있는 Android/iOS 앱입니다.">
+  <title>EZCooln - 쿨엔조이 모바일 클라이언트</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #1f2328;
+      background: #ffffff;
+    }
+    a {
+      color: #0969da;
+    }
+    .hero {
+      padding: 48px 20px 36px;
+      border-bottom: 1px solid #d0d7de;
+      background: #f6f8fa;
+    }
+    .hero-inner,
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .app-header {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 20px;
+      align-items: center;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 32px rgba(31, 35, 40, 0.16);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0;
+      color: #57606a;
+      font-size: 18px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 16px;
+      border: 1px solid #0969da;
+      border-radius: 7px;
+      color: #ffffff;
+      background: #0969da;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .button.secondary {
+      color: #0969da;
+      background: transparent;
+    }
+    main {
+      padding: 34px 20px 48px;
+    }
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+      line-height: 1.35;
+    }
+    p, li {
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 18px 0 8px;
+    }
+    .feature {
+      min-height: 144px;
+      padding: 16px;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+    .feature strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding: 0;
+      list-style: none;
+    }
+    .board-grid li {
+      padding: 12px 14px;
+      border: 1px solid #d0d7de;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+    .meta {
+      color: #656d76;
+      font-size: 14px;
+    }
+    .en {
+      display: block;
+      margin-top: 4px;
+      color: #57606a;
+    }
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 22px 20px 42px;
+      border-top: 1px solid #d0d7de;
+      color: #656d76;
+      font-size: 14px;
+    }
+    @media (max-width: 720px) {
+      .app-header {
+        grid-template-columns: 76px minmax(0, 1fr);
+      }
+      .app-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 18px;
+      }
+      h1 {
+        font-size: 27px;
+      }
+      .subtitle {
+        font-size: 16px;
+      }
+      .feature-grid,
+      .board-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #e6edf3;
+        background: #0d1117;
+      }
+      .hero {
+        border-color: #30363d;
+        background: #161b22;
+      }
+      .subtitle,
+      .meta,
+      .en,
+      footer {
+        color: #8b949e;
+      }
+      a {
+        color: #58a6ff;
+      }
+      .button {
+        border-color: #58a6ff;
+        color: #0d1117;
+        background: #58a6ff;
+      }
+      .button.secondary {
+        color: #58a6ff;
+        background: transparent;
+      }
+      .feature,
+      .board-grid li,
+      footer {
+        border-color: #30363d;
+        background: #0d1117;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="app-header">
+        <img class="app-icon" src="/images/ezcooln_icon_1024.png" alt="EZCooln 앱 아이콘">
+        <div>
+          <h1>EZCooln - 쿨엔조이 모바일 클라이언트</h1>
+          <p class="subtitle">쿨엔조이 게시판을 빠르게 훑고, 관심 글을 읽고, 댓글과 글쓰기까지 이어가세요.</p>
+          <span class="en" lang="en">EZCooln helps you browse Coolenjoy boards, read articles, and continue into comments and writing on mobile.</span>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="button" href="https://play.google.com/store/apps/details?id=app.oskm.ezcooln">Google Play에서 보기</a>
+        <a class="button secondary" href="https://oskmkr.github.io/ezcooln_support.html">지원 페이지</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <p class="meta">Android 및 iOS 지원 | 문의: <a href="mailto:honeyteam00@gmail.com">honeyteam00@gmail.com</a></p>
+
+    <h2>쿨엔조이를 앱처럼 편하게</h2>
+    <p>
+      EZCooln은 Coolenjoy 웹 서비스를 모바일 환경에 맞춰 정리한 비공식 클라이언트입니다. 통합게시판, 베스트 게시물,
+      정보광장, 하드웨어 포럼, 커뮤니티 게시판을 간결한 목록과 카드형 화면으로 볼 수 있고, 게시글 상세와 댓글도 앱 안에서
+      자연스럽게 이어집니다.
+    </p>
+    <p class="en" lang="en">
+      EZCooln is an unofficial client that adapts the Coolenjoy web service for mobile. It provides compact board lists,
+      best posts, hardware forums, community boards, article details, and comments in an app-friendly experience.
+    </p>
+
+    <h2>주요 기능</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <strong>게시판 탐색</strong>
+        통합게시판, 베스트 게시물, 이벤트, 정보광장, 하드웨어 포럼, 커뮤니티 게시판을 빠르게 이동합니다.
+      </div>
+      <div class="feature">
+        <strong>필터와 정렬</strong>
+        게시판별 분류, 주간/월간 댓글·추천·조회 필터, 검색과 페이지 이동으로 필요한 글을 찾습니다.
+      </div>
+      <div class="feature">
+        <strong>읽기와 참여</strong>
+        게시글 본문, 댓글, 참고 링크를 확인하고 Coolenjoy 계정으로 댓글, 답글, 글쓰기, 수정 기능을 사용할 수 있습니다.
+      </div>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <strong>관심 게시판</strong>
+        자주 보는 게시판을 즐겨찾기에 담아 첫 화면에서 바로 접근합니다.
+      </div>
+      <div class="feature">
+        <strong>읽음과 차단</strong>
+        읽은 글 표시, 차단 사용자, 내장 브라우저 설정을 기기 안에 저장합니다.
+      </div>
+      <div class="feature">
+        <strong>앱 안팎 연결</strong>
+        내장 WebView, 외부 브라우저, 공유, 주소 복사를 상황에 맞게 사용할 수 있습니다.
+      </div>
+    </div>
+
+    <h2>지원 게시판</h2>
+    <ul class="board-grid">
+      <li>베스트 게시물, 통합게시판</li>
+      <li>이벤트, 예·특가존, 포인트 이벤트</li>
+      <li>공식 리뷰, 벤치마크, 필테/사용기, 뉴스/신제품</li>
+      <li>CPU, 그래픽카드, 오버클럭, 디스플레이, SSD/HDD, 케이스/튜닝</li>
+      <li>쿨러, 키보드/마우스, 사운드, VR, 파워, 조립/견적, 네트워크</li>
+      <li>자유게시판, 소모임, 게임게시판, 지름/알뜰정보, 회원장터</li>
+    </ul>
+
+    <h2>비공식 클라이언트 안내</h2>
+    <p>
+      EZCooln은 Coolenjoy 운영 주체와 제휴하거나 공식 인증을 받은 앱이 아닙니다. 게시글, 댓글, 계정, 쿠키, 외부 링크 등
+      Coolenjoy 웹 서비스에서 처리되는 정보에는 Coolenjoy의 이용약관과 개인정보 처리방침이 적용됩니다.
+    </p>
+    <p class="en" lang="en">
+      EZCooln is not affiliated with, endorsed by, or officially certified by Coolenjoy. Coolenjoy's own terms and privacy
+      policy apply to posts, comments, accounts, cookies, external links, and other information processed by the Coolenjoy
+      web service.
+    </p>
+
+    <h2>문서 및 지원</h2>
+    <ul>
+      <li><a href="https://oskmkr.github.io/ezcooln_support.html">EZCooln 지원 페이지</a></li>
+      <li><a href="https://oskmkr.github.io/ezcooln_privacy_policy.html">EZCooln 개인정보 처리방침</a></li>
+      <li><a href="https://oskmkr.github.io/app-ads.txt">app-ads.txt</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    © 2026 Honey Team. EZCooln is an unofficial mobile client for browsing Coolenjoy.
+  </footer>
+</body>
+</html>
